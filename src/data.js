@@ -62,7 +62,7 @@ export const oddities = [
 
 // ---- Défi « Pitch » : collez ici le lien de la vidéo (YouTube, Drive, PeerTube…) ----
 export const PITCH = {
-  url: '', // ex. 'https://youtu.be/xxxxxxxxxxx'
+ url: 'https://drive.google.com/drive/u/0/folders/1pK06Ug7OeF0E17JOSsphLZ71rtfw8cJx',
   duration: '3:00',
   format: 'Vidéo-montage avec son',
   description: "Une IA obscure nous a projetés en 2046… et nous sommes revenus avec un musée. En 180 secondes, nous racontons notre voyage : quarante ans de réussites humaines, des souvenirs du futur qui s'effacent, et pourquoi nous avons choisi d'en faire un musée ouvert à toutes et tous. Pas de diaporama : un récit, des images, et une seule envie, donner envie de construire l'avenir que nous avons aperçu.",
