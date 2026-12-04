@@ -1,4 +1,6 @@
 # Musée des Souvenirs du Futur — Nuit de l'Info 2026
+## Pitch vidéo
+[▶ Regarder notre pitch (180 secondes)](https://drive.google.com/drive/u/0/folders/1pK06Ug7OeF0E17JOSsphLZ71rtfw8cJx)
 
 Site officiel du musée des réussites de l'Humanité (2006 → 2046), en React + Vite.
 Faire défiler la page = voyager dans le temps : chaque section porte le style de son époque,
